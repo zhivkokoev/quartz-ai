@@ -1,17 +1,21 @@
-# Quartz v5
+# Quartz v5 — AI Edition
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+This repository is a fork of [jackyzha0/quartz](https://github.com/jackyzha0/quartz), the static site generator for publishing your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website. This fork adds **AI integration plugins and features** on top of upstream Quartz.
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+For everything about core Quartz (installation, configuration, authoring, hosting), see the upstream documentation: https://quartz.jzhao.xyz/
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+## What this fork adds
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+- **AI Chat plugin** ([`plugins/ai-chat`](plugins/ai-chat/README.md)): a floating chat balloon on every page while you run `npx quartz build --serve`. Discuss the current page with an AI model, attach comments to selected text, review AI-proposed edits as diffs and apply or reject them, browse version history, restore earlier versions and export patches. It is author-mode only: a normal `quartz build` ships no chat code.
+  - Design and status: [`plugins/ai-chat/spec/ai-chat.md`](plugins/ai-chat/spec/ai-chat.md)
+  - Docs page: [`docs/plugins/AIChat.md`](docs/plugins/AIChat.md)
 
-## Sponsors
+More AI-related plugins and features are planned.
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+## Getting started
+
+Follow the upstream Quartz setup, then see the [AI Chat README](plugins/ai-chat/README.md) for how to create an Anthropic API key and store it in a gitignored `.env` file.
+
+## Credits and license
+
+Quartz is created by [Jacky Zhao](https://github.com/jackyzha0) and the Quartz contributors. This fork keeps the upstream license; see [`LICENSE.txt`](LICENSE.txt).
